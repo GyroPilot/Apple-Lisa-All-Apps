@@ -17,6 +17,7 @@ want onto your own Office System disk.
 | `LISA_TOOLS_1.dc42` ("Lisa Tools 1") | LisaFuji 1.2, LisaFuji Browser 1.3, LisaTwinClock 1.3, LisaCheckers 1.2, LisaSalvo 1.2, ESPFuji 0.2, LisaFetch 0.1, Lisa TattleTale 1.0 |
 | `LISA_TOOLS_2.dc42` ("Lisa Tools 2") | Lisa Reversi 1.0, LisaSolstice 1.0, Minesweeper (by Alex Anderson-McLeod), TETRIS (by Reid) |
 | `LISA_TOOLS_3.dc42` ("Lisa Tools 3") | LISACom 1.7.1, LISA Slide Show 1.1 (Atkinson Point) with starter pictures, Lisa Slide Puzzle 1.0, LisaFileMover 1.1 |
+| `LISATEACHTEXT_1_0.dc42` ("LisaTeachText 1.0") | LisaTeachText 1.0, a read-me viewer like TeachText on the Mac, with its README.TEXT |
 
 Lisa TattleTale: as debuted and seen on David Greelish's ClassicComputingMedia channel, where Lisa TattleTale was
 first announced: https://youtu.be/CVZXU_ZMdVE
