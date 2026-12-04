@@ -18,6 +18,7 @@ want onto your own Office System disk.
 | `LISA_TOOLS_2.dc42` ("Lisa Tools 2") | Lisa Reversi 1.0, LisaSolstice 1.0, Minesweeper (by Alex Anderson-McLeod), TETRIS (by Reid) |
 | `LISA_TOOLS_3.dc42` ("Lisa Tools 3") | LISACom 1.7.1, LISA Slide Show 1.1 (Atkinson Point) with starter pictures, Lisa Slide Puzzle 1.0, LisaFileMover 1.1 |
 | `LISATEACHTEXT_1_0.dc42` ("LisaTeachText 1.0") | LisaTeachText 1.0, a read-me viewer like TeachText on the Mac, with its README.TEXT |
+| `LISATATTLETALE_2_0.dc42` ("Lisa TattleTale 2.0") | Lisa TattleTale 2.0: system information, now with the ROMs themselves (page R) and saved configurations. "Lisa Tools 1" still has 1.0 (2.0 does not fit there). |
 
 Lisa TattleTale: as debuted and seen on David Greelish's ClassicComputingMedia channel, where Lisa TattleTale was
 first announced: https://youtu.be/CVZXU_ZMdVE
