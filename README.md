@@ -3,6 +3,8 @@
 All of my free Lisa Office System tools and Mac XL applications in one place, as floppy images, kept up to date.
 Download them from the [latest release](https://github.com/GyroPilot/Apple-Lisa-All-Apps/releases/latest).
 
+**User manual:** every tool and application, ESPFuji and the SD card set, with screenshots: [Apple_Lisa_and_Mac_XL_Software_Manual.pdf](https://github.com/GyroPilot/Apple-Lisa-All-Apps/releases/latest/download/Apple_Lisa_and_Mac_XL_Software_Manual.pdf) (81 pages, 6 MB).
+
 **Want everything ready to start on an ESProFile?** The SD card set (the Selector, a Lisa Office System 3.1 disk with
 the Lisa tools installed, and a MacWorks disk with the Mac XL applications) is at
 **https://lisa-gw1.tailc2f141.ts.net/downloads/**. It holds Apple's system software as well, so it is not kept here.
